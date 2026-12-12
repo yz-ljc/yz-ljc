@@ -27,8 +27,8 @@ jobs:
         with:
           github_user_name: yz-ljc
           outputs: |
-            dist/github-snake-light.svg?color_snake=3b78b8&color_dots=eef2f6,cce2f6,94c2eb,5b9bd5,2d649e
-            dist/github-snake-dark.svg?color_snake=84b8eb&color_dots=232833,1e3b5c,2d5c8f,538fd1,84b8eb
+            dist/github-snake-light.svg?color_snake=#bc7fa4&color_dots=#ece8f0,#d4c8e4,#b6a0d0,#927ab5,#725a94
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#e5bad1&color_dots=#2b2933,#4f435f,#77618f,#a18ab9,#cdb4e1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
