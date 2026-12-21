@@ -22,6 +22,42 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Make background transparent
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          p = Path("profile-3d-contrib/profile-season.svg")
+          svg = p.read_text(encoding="utf-8")
+
+          css = """
+          svg > rect:first-of-type {
+            fill: none !important;
+          }
+
+          @media (prefers-color-scheme: dark) {
+            .fill-fg, .fill-strong, text {
+              fill: #e6edf3;
+            }
+            .stroke-fg {
+              stroke: #e6edf3;
+            }
+            .fill-weak {
+              fill: #aab8c6;
+            }
+            .stroke-weak {
+              stroke: #aab8c6;
+            }
+          }
+          """
+
+          if "</style>" not in svg:
+              raise ValueError("Unexpected SVG format")
+
+          svg = svg.replace("</style>", css + "</style>", 1)
+          p.write_text(svg, encoding="utf-8")
+          PY
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
@@ -31,5 +67,5 @@ jobs:
 
           git diff --cached --quiet && exit 0
 
-          git commit -m "Update 3D contribution graph"
+          git commit -m "Update transparent 3D contributions"
           git push
