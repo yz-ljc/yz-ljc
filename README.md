@@ -11,17 +11,17 @@
 <br>
 
 <p align="center">
-  <img src="https://dev.java/favicon.ico" height="42" alt="Java" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png" height="42" alt="Python" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://www.typescriptlang.org/icons/icon-48x48.png" height="42" alt="TypeScript" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/vuejs/art/master/logo.png" height="42" alt="Vue.js" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://www.w3.org/html/logo/downloads/HTML5_Badge_512.png" height="42" alt="HTML5" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" height="42" alt="Git" />
+  <img src="https://dev.java/favicon.ico" height="32" alt="Java" />
+  &nbsp;&nbsp;
+  <img src="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png" height="32" alt="Python" />
+  &nbsp;&nbsp;
+  <img src="https://www.typescriptlang.org/icons/icon-48x48.png" height="32" alt="TypeScript" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/vuejs/art/master/logo.png" height="32" alt="Vue.js" />
+  &nbsp;&nbsp;
+  <img src="https://www.w3.org/html/logo/downloads/HTML5_Badge_512.png" height="32" alt="HTML5" />
+  &nbsp;&nbsp;
+  <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" height="32" alt="Git" />
 </p>
 
 ---
