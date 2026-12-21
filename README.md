@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-season.svg" alt="3D Contributions" />
+  <img width="80%" src="./profile-3d-contrib/profile-season.svg" alt="3D Contributions" />
 </p>
 
 ---
