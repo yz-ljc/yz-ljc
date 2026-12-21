@@ -1,11 +1,11 @@
-<h1 align="center">YZ_Ljc_</h1>
+<h1 align="center">Hi, I'm YZ_Ljc_</h1>
 
 <p align="center">
   <img src="https://count.getloli.com/@yz-ljc-profile?theme=moebooru&length=7" alt="Visitor Counter" />
 </p>
 
 <p align="center">
-  业余兴趣开发者，目前活跃于 Minecraft 插件开发，QQ 机器人开发。
+  业余兴趣开发者，目前活跃于 Minecraft 插件开发，QQ 机器人开发
 </p>
 
 <br>
@@ -27,7 +27,10 @@
 ---
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats-shenao1100s-projects.vercel.app/api?username=yz-ljc&show_icons=true&rank_icon=github&bg_color=ffffff&title_color=2196F3&text_color=434D58&icon_color=58A6FF&ring_color=2196F3&border_color=E4E8ED" alt="GitHub Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-shenao1100s-projects.vercel.app/api?username=yz-ljc&show_icons=true&rank_icon=github&bg_color=00000000&hide_border=true&title_color=58A6FF&text_color=E6EDF3&icon_color=79C0FF&ring_color=58A6FF">
+    <img height="180" src="https://github-readme-stats-shenao1100s-projects.vercel.app/api?username=yz-ljc&show_icons=true&rank_icon=github&bg_color=00000000&hide_border=true&title_color=2196F3&text_color=434D58&icon_color=58A6FF&ring_color=2196F3" alt="GitHub Stats" />
+  </picture>
 </p>
 
 <p align="center">
